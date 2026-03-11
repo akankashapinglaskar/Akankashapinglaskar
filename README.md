@@ -100,19 +100,8 @@ Performance testing using k6.io including:
 
 ---
 
-## 📊 GitHub Statistics
-
-![GitHub stats](https://github-readme-stats.vercel.app/api?username=akankashapinglaskar&show_icons=true)
-
----
-
-## 📈 Most Used Languages
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=akankashapinglaskar&layout=compact)
-
----
-
 ## 📫 Contact
 
 LinkedIn: https://linkedin.com/in/akankasha-shinde-369a8a14a/ 
+
 Email: akankashapinglaskar@gmail.com
